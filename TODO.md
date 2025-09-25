@@ -1,0 +1,7 @@
+- [x] Create migration to add 'data_cadastro' column to books table
+- [x] Run the migration
+- [x] Update Book model to include 'data_cadastro' in fillable
+- [x] Update BookController: add create() method, update store() to validate data_cadastro
+- [x] Create resources/views/books/create.blade.php with form fields for title, author_id, data_cadastro
+- [x] Update resources/views/authors/index.blade.php to display data_cadastro in books table and pass books data from route
+- [ ] Test the book creation and listing
